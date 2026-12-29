@@ -2,7 +2,7 @@
 
 FinalExamReelGen turns a technical question into a 30-second vertical video so creators can teach viewers something new while they scroll.
 
-**[Watch the project demo on YouTube](https://youtu.be/VIDEO_ID)** · [View the generated reel (MP4)](examples/ReelWindTurbinesEnglish.mp4)
+**[Watch the project demo on YouTube](https://youtu.be/dLb-1W2USg4)** · [View the generated reel (MP4)](examples/ReelWindTurbinesEnglish.mp4)
 
 <!-- Replace VIDEO_ID with the ID of your final YouTube presentation. -->
 
